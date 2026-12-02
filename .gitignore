@@ -1,0 +1,14 @@
+
+# Windows generated files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Sensitive files
+.env
+credentials.txt
+secrets.txt
